@@ -1,0 +1,22 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+
+# Compiler / linker artifacts (if they appear outside Debug/Release)
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# Eclipse workspace metadata (only if this folder is opened as a workspace)
+.metadata/
+
+# OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
